@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Entre em contato com a Aventura Selvagem Rafting para reservas, dúvidas sobre passeios e localização.">
+    <meta name="author" content="Thalita Cristina">
+    <title>Fale Conosco | Aventura Selvagem Rafting</title>
+    <link rel="stylesheet" href="estilos/rafting.css">
+</head>
+<body>
+    <header>
+        <img src="imagens/logo.png" alt="Logo Aventura Selvagem Rafting">
+        <nav>
+            <ul>
+                <li><a href="index.html">Página Inicial</a></li>
+                <li><a href="sobre.html">Sobre Nós</a></li>
+                <li><a href="trips.html">Passeios</a></li>
+                <li><a href="contato.html">Fale Conosco</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="empresa-info">
+            <h1>Aventura Selvagem Rafting</h1>
+            <p>123 Rua Principal do Rio</p>
+            <p>Foz do Iguaçu, Paraná</p>
+            <p>+55 45 99999-9999</p>
+            <p>info@corredeiras.com</p>
+        </section>
+
+        <div class="contato-grid">
+            <div class="mapa-box">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3600.123456789!2d-54.5854!3d-25.5469!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDMyJzQ4LjgiUyA1NMKwMzUnMDcuNCJX!5e0!3m2!1spt-BR!2sbr!4v1700000000000" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Mapa de localização da empresa">
+                </iframe>
+            </div>
+
+            <form action="#" method="post" class="formulario-contato">
+                <div class="campo-linha">
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite aqui" required>
+                </div>
+
+                <div class="campo-linha">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="Digite aqui" required>
+                </div>
+
+                <div class="campo-linha campo-radio">
+                    <span>Propósito da Mensagem</span>
+                    <div class="opcoes-radio">
+                        <label for="consulta">
+                            <input type="radio" id="consulta" name="proposito" value="consulta-geral" required>
+                            Consulta Geral
+                        </label>
+                        <label for="reserva">
+                            <input type="radio" id="reserva" name="proposito" value="pergunta-reserva">
+                            Pergunta sobre Reserva
+                        </label>
+                        <label for="sugestao">
+                            <input type="radio" id="sugestao" name="proposito" value="sugestao-site">
+                            Sugestão de Site
+                        </label>
+                    </div>
+                </div>
+
+                <div class="campo-coluna">
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="4" placeholder="Digite aqui" required></textarea>
+                </div>
+
+                <div class="campo-checkbox">
+                    <label for="newsletter">
+                        <input type="checkbox" id="newsletter" name="newsletter" value="sim">
+                        Quero receber a newsletter mensal
+                    </label>
+                </div>
+
+                <button type="submit" class="btn-enviar">Entrar em Contato!</button>
+            </form>
+        </div>
+
+        <section class="equipe-secao">
+            <h2>Estamos Aqui para Servi-lo</h2>
+            <div class="equipe-grid">
+                <figure>
+                    <img src="imagens/funcionario1.jpg" alt="Lucas Mendes - Líder de Expedições">
+                    <figcaption>Lucas Mendes — Líder de Expedições</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/funcionario2.jpg" alt="Mariana Costa - Coordenadora de Segurança">
+                    <figcaption>Mariana Costa — Coordenadora de Segurança</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/funcionario3.jpg" alt="Adelia Martins - Atendimento e Reservas">
+                    <figcaption>Adelia Martins — Atendimento e Reservas</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 | Aventura Selvagem Rafting | Thalita Cristina</p>
+        <nav class="redes-sociais">
+            <a href="https://facebook.com"><img src="imagens/facebook.svg" alt="Facebook"></a>
+            <a href="https://instagram.com"><img src="imagens/instagram.svg" alt="Instagram"></a>
+            <a href="https://youtube.com"><img src="imagens/youtube-square.svg" alt="YouTube"></a>
+        </nav>
+    </footer>
+</body>
+</html>

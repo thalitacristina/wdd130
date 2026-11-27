@@ -44,7 +44,6 @@ header img {
   justify-self: center;
 }
 
-
 header nav ul {
   list-style: none;
   display: flex;
@@ -66,6 +65,7 @@ header nav a:hover {
   background-color: var(--cor-secundaria);
   color: #ffffff;
 }
+
 
 .hero {
   position: relative;
@@ -112,7 +112,6 @@ header nav a:hover {
   border-radius: 4px;
 }
 
-
 section {
   margin: 2rem 0;
   padding: 1.5rem 1rem;
@@ -127,11 +126,33 @@ section h2 {
   padding-bottom: 0.3rem;
 }
 
-
-.historia {
+.historia,
+.equipe-secao {
   background-color: #e8e4ce;
   border-radius: 6px;
 }
+
+.galeria figure,
+.equipe-grid figure {
+  border: 1px solid #c0c0c0;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 5px;
+  margin: 0;
+}
+
+.galeria figcaption,
+.equipe-grid figcaption {
+  background-color: #222222;
+  color: #ffffff;
+  font: italic smaller sans-serif;
+  padding: 4px;
+  text-align: center;
+  margin-top: 5px;
+}
+
 
 .historia-conteudo {
   display: grid;
@@ -147,21 +168,10 @@ section h2 {
   object-fit: cover;
 }
 
-
 .galeria {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
   gap: 12px;
-}
-
-.galeria figure {
-  border: 1px solid #c0c0c0;
-  background-color: #ffffff;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  padding: 5px;
-  margin: 0;
 }
 
 .galeria img {
@@ -171,15 +181,110 @@ section h2 {
   display: block;
 }
 
-.galeria figcaption {
-  background-color: #222222;
-  color: #ffffff;
-  font: italic smaller sans-serif;
-  padding: 4px;
+
+.empresa-info {
   text-align: center;
-  margin-top: 5px;
+  padding-bottom: 0;
 }
 
+.empresa-info h1 {
+  font-family: var(--fonte-titulo);
+  color: var(--cor-primaria);
+  margin-bottom: 0.5rem;
+}
+
+.empresa-info p {
+  font-weight: bold;
+  margin: 0.15rem 0;
+}
+
+.contato-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.mapa-box iframe {
+  width: 100%;
+  height: 365px;
+  border: 0;
+  border-radius: 6px;
+  display: block;
+}
+
+.formulario-contato {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.campo-linha {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.campo-radio {
+  align-items: start;
+}
+
+.opcoes-radio,
+.campo-coluna {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.opcoes-radio label,
+.campo-checkbox label {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  cursor: pointer;
+}
+
+.formulario-contato input[type="text"],
+.formulario-contato input[type="email"],
+.formulario-contato textarea {
+  width: 100%;
+  padding: 0.55rem;
+  border: 1px solid #c0c0c0;
+  border-radius: 4px;
+  font-family: var(--fonte-corpo);
+  font-size: 0.95rem;
+}
+
+.btn-enviar {
+  background-color: var(--cor-primaria);
+  color: #ffffff;
+  border: none;
+  padding: 0.75rem;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-enviar:hover {
+  background-color: var(--cor-secundaria);
+}
+
+.equipe-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.equipe-grid img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+  object-position: center top;
+}
 
 footer {
   background-color: var(--cor-primaria);
